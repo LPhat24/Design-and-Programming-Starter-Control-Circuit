@@ -1,0 +1,1124 @@
+{
+  "uuid": "cee0a15d07682c4b7f80ef172b2417bc",
+  "path": "Offline/HethongDien_dientuOto",
+  "name": "HethongDien_dientuOto",
+  "content": "",
+  "created_at": "2025-10-08 11:45:54",
+  "updated_at": "2025-10-08 19:48:14",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "e867d8118fd838fb0e68781c9905364e",
+      "title": "Sheet_1",
+      "description": "",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "e7a605fb1da54b92909e911dc3ba252a": 1,
+        "5224c51789124eb5b437ae63db42f453": 2,
+        "558544218f394a2ab5fa76e69e3c65e6": 1,
+        "747eb179304d443eb9ccd38201faa513": 1,
+        "4a631213c2f647bd855b973bb9bcf107": 5,
+        "b5ab05e2845c43b4acca1a52a0021736": 1,
+        "4693056bd3d2389fcd7db79c0778d2d2": 1,
+        "5ff90cee6f921cd0c2182c05fabf8e23": 1,
+        "64b30e17ca9a4d97bc55d0095b519ab4": 1,
+        "f015014a315a496bb4333d36d327b8f7": 1,
+        "239217e38cec483289b7ac21cabde5e9": 1,
+        "0053c5444d6b4863a35b224302606348": 1,
+        "a9b82b518e43412aa2e026c5c9c37ac7": 1,
+        "4b19e91f05f84ebf950f76e25c71f67a": 1,
+        "7c5126a909f240afa5cb75cd52e03125": 2,
+        "04196035b7624f21a0742d63e7c7617c": 1,
+        "89517beaab5e4e88972ab8eac7a9ac72": 2,
+        "5ac15dc9c65c439ca0501897fd5de802": 1,
+        "591d38a9dce8418cb3fb49566fdd5cf3": 1,
+        "55792152921e4dd39bca0a771a78f25e": 6
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "Brake Button",
+          1,
+          "THROUGH-HOLE 6X6MM PUSH BUTTON",
+          "B1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "Start/Stop Button",
+          1,
+          "THROUGH-HOLE 6X6MM PUSH BUTTON",
+          "B2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1000uF",
+          1,
+          "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+          "C1",
+          {
+            "Manufacturer Part": "ERA25V1000M10X17",
+            "Manufacturer": "JIERR(捷而瑞)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C49256799"
+          }
+        ],
+        [
+          "100nF",
+          6,
+          "CAP-TH_L7.2-W3.5-P5.00-D0.5",
+          "C2,C3,C4,C5,C6,C7",
+          {
+            "Manufacturer Part": "Calibration capacitor100nF（104）100V,5%",
+            "Manufacturer": "ReliaPro",
+            "Supplier": "LCSC",
+            "Supplier Part": "C26609"
+          }
+        ],
+        [
+          "KF1000-Power",
+          1,
+          "CONN-TH_KF1000-2P",
+          "CN1",
+          {
+            "Manufacturer Part": "KF1000-2P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900149030"
+          }
+        ],
+        [
+          "LED_Traffic",
+          1,
+          "HDR-TH_4P-P2.54-V-M-1",
+          "CN2",
+          {
+            "Manufacturer Part": "YZT1071-25116-04025-01",
+            "Manufacturer": "Xinyangze(鑫扬泽)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22368238"
+          }
+        ],
+        [
+          "KF1000-Starter",
+          1,
+          "CONN-TH_KF1000-2P",
+          "CN3",
+          {
+            "Manufacturer Part": "KF1000-2P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900149030"
+          }
+        ],
+        [
+          "PH2.0-6P-Encoder",
+          1,
+          "CONN-TH_WAFER-PH2.0-6PZZ-GR",
+          "CN4",
+          {
+            "Manufacturer Part": "WAFER-PH2.0-6PZZ-GR",
+            "Manufacturer": "XUNPU(讯普)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20617123"
+          }
+        ],
+        [
+          "KF128-5.08-2P",
+          1,
+          "CONN-TH_P5.08_KF128-5.08-2P",
+          "CN5",
+          {
+            "Manufacturer Part": "KF128-5.08-2P-AA",
+            "Manufacturer": "KEFA(科发)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C474952"
+          }
+        ],
+        [
+          "XH2.54-CurrentSensor",
+          1,
+          "CONN-TH_3P-P2.54_2501S-3P",
+          "CN6",
+          {
+            "Manufacturer Part": "ZX-XH2.54-3PZZ",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7429633"
+          }
+        ],
+        [
+          "1N4007-E3/54",
+          1,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-FD",
+          "D1",
+          {
+            "Manufacturer Part": "1N4007-E3/54",
+            "Manufacturer": "VISHAY(威世)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C84643"
+          }
+        ],
+        [
+          "SR340_C397615",
+          1,
+          "DO-201AD_BD5.3-L8.4-P12.50-D1.4-RD",
+          "D2",
+          {
+            "Manufacturer Part": "SR340",
+            "Manufacturer": "AnBon(安邦)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C397615"
+          }
+        ],
+        [
+          "Fuse 0.5A",
+          1,
+          "FUSE-TH_BLX-A-B",
+          "F1",
+          {
+            "Manufacturer Part": "BLX-A-B",
+            "Manufacturer": "XFCN(兴飞)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41371862"
+          }
+        ],
+        [
+          "Fuse 3A",
+          1,
+          "FUSE-TH_BLX-A-B",
+          "F2",
+          {
+            "Manufacturer Part": "BLX-A-B",
+            "Manufacturer": "XFCN(兴飞)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41371862"
+          }
+        ],
+        [
+          "SRA-05VDC-CL",
+          1,
+          "RELAY-TH_SRA-X-CX",
+          "K1",
+          {
+            "Manufacturer Part": "SRA-05VDC-CL",
+            "Manufacturer": "松乐",
+            "Supplier": "LCSC",
+            "Supplier Part": "C99666"
+          }
+        ],
+        [
+          "SSD1306-OLED-128X64-I2C",
+          1,
+          "SSD1306-OLED-128X64-I2C",
+          "LCD1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "LED_Starter",
+          1,
+          "LED-TH_BD3.0-P2.54-FD",
+          "LED1",
+          {
+            "Manufacturer Part": "204-10SUGC/S400-A5-L",
+            "Manufacturer": "EVERLIGHT(亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C99763"
+          }
+        ],
+        [
+          "ESP32-NODEMCU-30PIN",
+          1,
+          "ESP32-NODEMCU-30PIN",
+          "M1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "Espreciff",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PC817C",
+          1,
+          "DIP-4_L4.6-W6.5-P2.54-LS7.6-BL",
+          "O1",
+          {
+            "Manufacturer Part": "PC817C-Fe-DL",
+            "Manufacturer": "MICRONE(南京微盟)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C427589"
+          }
+        ],
+        [
+          "2SC1815L",
+          1,
+          "TO-92-3_L4.9-W3.7-P2.54-L",
+          "Q1",
+          {
+            "Manufacturer Part": "2SC1815L-GR-T92-B",
+            "Manufacturer": "UTC(友顺)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C73309"
+          }
+        ],
+        [
+          "470 Ohm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "12 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "Gear_Switch",
+          1,
+          "SW-TH_MTS-103",
+          "SW1",
+          {
+            "Manufacturer Part": "pu-mts-103 ON-OFF-ON",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900183726"
+          }
+        ],
+        [
+          "DC-DC MP2307DN",
+          1,
+          "MP2307DN_DC_DC_DOWN",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1759917198,
+      "createTime": 1759898754,
+      "histories": [],
+      "created_at": "2025-10-08 11:45:54",
+      "updated_at": "2025-10-08 16:53:18"
+    },
+    {
+      "uuid": "f581ce831faa9bebc61a36fbcfa2b169",
+      "puuid": "cee0a15d07682c4b7f80ef172b2417bc",
+      "title": "PCB_HethongDien_dientuOto",
+      "filename": "PCB_HethongDien_dientuOto.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "0ebf6f0619f946acad45ec0dbc7f4aff": 4,
+        "8142d8e4e1634c87aa701be4991ff875": 2,
+        "b460d747c63a401193139db5d6031771": 12,
+        "2fc43b455a224676acef8959847d927e": 4,
+        "31a453d5adfc45cea944a6450adf2918": 2,
+        "136c310ac0c84278991a3db844bf695e": 2,
+        "9c59300a043645ff87ff35e805ff82f5": 2,
+        "6f03059a573f4700805bb9a6dfa3c822": 2,
+        "f9b6c4acbda64b569861a21e133c291c": 2,
+        "ba4a753162c8448790556d107c1b6560": 2,
+        "3639eca6b4b44c218ac5d72b7accf2a1": 4,
+        "d8ab81c31f294d2da4cb9751a61dbd65": 2,
+        "c0d0de2a89f24b6aa00858b86433a230": 2,
+        "461333d4c3214d80a3f333e8a832219c": 2,
+        "607458636fe84ab38c0edd19f01f9e20": 2,
+        "2b9b6f2a35734a199ff1482393809390": 2,
+        "7b085ca9f76c4e2bbf602ce48d179b2a": 2,
+        "7b7821c1ed2a4ca195e7902243794c2d": 10,
+        "0db51dd00d4845caa548cac23bd11007": 2,
+        "99835cf710e24178912d829b23212dea": 2
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "Brake Button",
+          1,
+          "THROUGH-HOLE 6X6MM PUSH BUTTON",
+          "B1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "Start/Stop Button",
+          1,
+          "THROUGH-HOLE 6X6MM PUSH BUTTON",
+          "B2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1000uF",
+          1,
+          "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+          "C1",
+          {
+            "Manufacturer Part": "ERA25V1000M10X17",
+            "Manufacturer": "JIERR(捷而瑞)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C49256799"
+          }
+        ],
+        [
+          "100nF",
+          6,
+          "CAP-TH_L7.2-W3.5-P5.00-D0.5",
+          "C2,C3,C4,C5,C6,C7",
+          {
+            "Manufacturer Part": "Calibration capacitor100nF（104）100V,5%",
+            "Manufacturer": "ReliaPro",
+            "Supplier": "LCSC",
+            "Supplier Part": "C26609"
+          }
+        ],
+        [
+          "KF1000-Power",
+          1,
+          "CONN-TH_KF1000-2P",
+          "CN1",
+          {
+            "Manufacturer Part": "KF1000-2P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900149030"
+          }
+        ],
+        [
+          "KF1000-Starter",
+          1,
+          "CONN-TH_KF1000-2P",
+          "CN3",
+          {
+            "Manufacturer Part": "KF1000-2P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900149030"
+          }
+        ],
+        [
+          "LED_Traffic",
+          1,
+          "HDR-TH_4P-P2.54-V-M-1",
+          "CN2",
+          {
+            "Manufacturer Part": "YZT1071-25116-04025-01",
+            "Manufacturer": "Xinyangze(鑫扬泽)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22368238"
+          }
+        ],
+        [
+          "PH2.0-6P-Encoder",
+          1,
+          "CONN-TH_WAFER-PH2.0-6PZZ-GR",
+          "CN4",
+          {
+            "Manufacturer Part": "WAFER-PH2.0-6PZZ-GR",
+            "Manufacturer": "XUNPU(讯普)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20617123"
+          }
+        ],
+        [
+          "KF128-5.08-2P",
+          1,
+          "CONN-TH_P5.08_KF128-5.08-2P",
+          "CN5",
+          {
+            "Manufacturer Part": "KF128-5.08-2P-AA",
+            "Manufacturer": "KEFA(科发)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C474952"
+          }
+        ],
+        [
+          "XH2.54-CurrentSensor",
+          1,
+          "CONN-TH_3P-P2.54_2501S-3P",
+          "CN6",
+          {
+            "Manufacturer Part": "ZX-XH2.54-3PZZ",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7429633"
+          }
+        ],
+        [
+          "1N4007-E3/54",
+          1,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-FD",
+          "D1",
+          {
+            "Manufacturer Part": "1N4007-E3/54",
+            "Manufacturer": "VISHAY(威世)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C84643"
+          }
+        ],
+        [
+          "SR340_C397615",
+          1,
+          "DO-201AD_BD5.3-L8.4-P12.50-D1.4-RD",
+          "D2",
+          {
+            "Manufacturer Part": "SR340",
+            "Manufacturer": "AnBon(安邦)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C397615"
+          }
+        ],
+        [
+          "Fuse 0.5A",
+          1,
+          "FUSE-TH_BLX-A-B",
+          "F1",
+          {
+            "Manufacturer Part": "BLX-A-B",
+            "Manufacturer": "XFCN(兴飞)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41371862"
+          }
+        ],
+        [
+          "Fuse 3A",
+          1,
+          "FUSE-TH_BLX-A-B",
+          "F2",
+          {
+            "Manufacturer Part": "BLX-A-B",
+            "Manufacturer": "XFCN(兴飞)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41371862"
+          }
+        ],
+        [
+          "SRA-05VDC-CL",
+          1,
+          "RELAY-TH_SRA-X-CX",
+          "K1",
+          {
+            "Manufacturer Part": "SRA-05VDC-CL",
+            "Manufacturer": "松乐",
+            "Supplier": "LCSC",
+            "Supplier Part": "C99666"
+          }
+        ],
+        [
+          "SSD1306-OLED-128X64-I2C",
+          1,
+          "SSD1306-OLED-128X64-I2C",
+          "LCD1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "LED_Starter",
+          1,
+          "LED-TH_BD3.0-P2.54-FD",
+          "LED1",
+          {
+            "Manufacturer Part": "204-10SUGC/S400-A5-L",
+            "Manufacturer": "EVERLIGHT(亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C99763"
+          }
+        ],
+        [
+          "ESP32-NODEMCU-30PIN",
+          1,
+          "ESP32-NODEMCU-30PIN",
+          "M1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "Espreciff",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PC817C",
+          1,
+          "DIP-4_L4.6-W6.5-P2.54-LS7.6-BL",
+          "O1",
+          {
+            "Manufacturer Part": "PC817C-Fe-DL",
+            "Manufacturer": "MICRONE(南京微盟)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C427589"
+          }
+        ],
+        [
+          "2SC1815L",
+          1,
+          "TO-92-3_L4.9-W3.7-P2.54-L",
+          "Q1",
+          {
+            "Manufacturer Part": "2SC1815L-GR-T92-B",
+            "Manufacturer": "UTC(友顺)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C73309"
+          }
+        ],
+        [
+          "470 Ohm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "12 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "Gear_Switch",
+          1,
+          "SW-TH_MTS-103",
+          "SW1",
+          {
+            "Manufacturer Part": "pu-mts-103 ON-OFF-ON",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900183726"
+          }
+        ],
+        [
+          "DC-DC MP2307DN",
+          1,
+          "MP2307DN_DC_DC_DOWN",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1759920734,
+      "createTime": 1759916236,
+      "histories": [],
+      "created_at": "2025-10-08 16:37:16",
+      "updated_at": "2025-10-08 17:52:14"
+    },
+    {
+      "uuid": "0f40e5d0ae538e216e544ff79bc9cdbe",
+      "puuid": "cee0a15d07682c4b7f80ef172b2417bc",
+      "title": "Report",
+      "filename": "Report.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "0ebf6f0619f946acad45ec0dbc7f4aff": 2,
+        "8142d8e4e1634c87aa701be4991ff875": 1,
+        "b460d747c63a401193139db5d6031771": 6,
+        "2fc43b455a224676acef8959847d927e": 2,
+        "31a453d5adfc45cea944a6450adf2918": 1,
+        "136c310ac0c84278991a3db844bf695e": 1,
+        "9c59300a043645ff87ff35e805ff82f5": 1,
+        "6f03059a573f4700805bb9a6dfa3c822": 1,
+        "f9b6c4acbda64b569861a21e133c291c": 1,
+        "ba4a753162c8448790556d107c1b6560": 1,
+        "3639eca6b4b44c218ac5d72b7accf2a1": 2,
+        "d8ab81c31f294d2da4cb9751a61dbd65": 1,
+        "c0d0de2a89f24b6aa00858b86433a230": 1,
+        "461333d4c3214d80a3f333e8a832219c": 1,
+        "607458636fe84ab38c0edd19f01f9e20": 1,
+        "2b9b6f2a35734a199ff1482393809390": 1,
+        "7b085ca9f76c4e2bbf602ce48d179b2a": 1,
+        "7b7821c1ed2a4ca195e7902243794c2d": 5,
+        "0db51dd00d4845caa548cac23bd11007": 1,
+        "99835cf710e24178912d829b23212dea": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "Brake Button",
+          1,
+          "THROUGH-HOLE 6X6MM PUSH BUTTON",
+          "B1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "Start/Stop Button",
+          1,
+          "THROUGH-HOLE 6X6MM PUSH BUTTON",
+          "B2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1000uF",
+          1,
+          "CAP-TH_BD10.0-P5.00-D0.6-FD_2",
+          "C1",
+          {
+            "Manufacturer Part": "ERA25V1000M10X17",
+            "Manufacturer": "JIERR(捷而瑞)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C49256799"
+          }
+        ],
+        [
+          "100nF",
+          6,
+          "CAP-TH_L7.2-W3.5-P5.00-D0.5",
+          "C2,C3,C4,C5,C6,C7",
+          {
+            "Manufacturer Part": "Calibration capacitor100nF（104）100V,5%",
+            "Manufacturer": "ReliaPro",
+            "Supplier": "LCSC",
+            "Supplier Part": "C26609"
+          }
+        ],
+        [
+          "KF1000-Power",
+          1,
+          "CONN-TH_KF1000-2P",
+          "CN1",
+          {
+            "Manufacturer Part": "KF1000-2P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900149030"
+          }
+        ],
+        [
+          "KF1000-Starter",
+          1,
+          "CONN-TH_KF1000-2P",
+          "CN3",
+          {
+            "Manufacturer Part": "KF1000-2P",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900149030"
+          }
+        ],
+        [
+          "LED_Traffic",
+          1,
+          "HDR-TH_4P-P2.54-V-M-1",
+          "CN2",
+          {
+            "Manufacturer Part": "YZT1071-25116-04025-01",
+            "Manufacturer": "Xinyangze(鑫扬泽)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C22368238"
+          }
+        ],
+        [
+          "PH2.0-6P-Encoder",
+          1,
+          "CONN-TH_WAFER-PH2.0-6PZZ-GR",
+          "CN4",
+          {
+            "Manufacturer Part": "WAFER-PH2.0-6PZZ-GR",
+            "Manufacturer": "XUNPU(讯普)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C20617123"
+          }
+        ],
+        [
+          "KF128-5.08-2P",
+          1,
+          "CONN-TH_P5.08_KF128-5.08-2P",
+          "CN5",
+          {
+            "Manufacturer Part": "KF128-5.08-2P-AA",
+            "Manufacturer": "KEFA(科发)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C474952"
+          }
+        ],
+        [
+          "XH2.54-CurrentSensor",
+          1,
+          "CONN-TH_3P-P2.54_2501S-3P",
+          "CN6",
+          {
+            "Manufacturer Part": "ZX-XH2.54-3PZZ",
+            "Manufacturer": "Megastar(兆星)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C7429633"
+          }
+        ],
+        [
+          "1N4007-E3/54",
+          1,
+          "DO-41_BD2.4-L4.7-P8.70-D0.9-FD",
+          "D1",
+          {
+            "Manufacturer Part": "1N4007-E3/54",
+            "Manufacturer": "VISHAY(威世)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C84643"
+          }
+        ],
+        [
+          "SR340_C397615",
+          1,
+          "DO-201AD_BD5.3-L8.4-P12.50-D1.4-RD",
+          "D2",
+          {
+            "Manufacturer Part": "SR340",
+            "Manufacturer": "AnBon(安邦)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C397615"
+          }
+        ],
+        [
+          "Fuse 0.5A",
+          1,
+          "FUSE-TH_BLX-A-B",
+          "F1",
+          {
+            "Manufacturer Part": "BLX-A-B",
+            "Manufacturer": "XFCN(兴飞)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41371862"
+          }
+        ],
+        [
+          "Fuse 3A",
+          1,
+          "FUSE-TH_BLX-A-B",
+          "F2",
+          {
+            "Manufacturer Part": "BLX-A-B",
+            "Manufacturer": "XFCN(兴飞)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C41371862"
+          }
+        ],
+        [
+          "SRA-05VDC-CL",
+          1,
+          "RELAY-TH_SRA-X-CX",
+          "K1",
+          {
+            "Manufacturer Part": "SRA-05VDC-CL",
+            "Manufacturer": "松乐",
+            "Supplier": "LCSC",
+            "Supplier Part": "C99666"
+          }
+        ],
+        [
+          "SSD1306-OLED-128X64-I2C",
+          1,
+          "SSD1306-OLED-128X64-I2C",
+          "LCD1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "LED_Starter",
+          1,
+          "LED-TH_BD3.0-P2.54-FD",
+          "LED1",
+          {
+            "Manufacturer Part": "204-10SUGC/S400-A5-L",
+            "Manufacturer": "EVERLIGHT(亿光)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C99763"
+          }
+        ],
+        [
+          "ESP32-NODEMCU-30PIN",
+          1,
+          "ESP32-NODEMCU-30PIN",
+          "M1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "Espreciff",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "PC817C",
+          1,
+          "DIP-4_L4.6-W6.5-P2.54-LS7.6-BL",
+          "O1",
+          {
+            "Manufacturer Part": "PC817C-Fe-DL",
+            "Manufacturer": "MICRONE(南京微盟)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C427589"
+          }
+        ],
+        [
+          "2SC1815L",
+          1,
+          "TO-92-3_L4.9-W3.7-P2.54-L",
+          "Q1",
+          {
+            "Manufacturer Part": "2SC1815L-GR-T92-B",
+            "Manufacturer": "UTC(友顺)",
+            "Supplier": "LCSC",
+            "Supplier Part": "C73309"
+          }
+        ],
+        [
+          "470 Ohm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "1 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R2",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "10 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R3",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "12 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R4",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "3 KOhm",
+          1,
+          "330KΩ_0.25W1%_PORNPIMON97-2",
+          "R5",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ],
+        [
+          "Gear_Switch",
+          1,
+          "SW-TH_MTS-103",
+          "SW1",
+          {
+            "Manufacturer Part": "pu-mts-103 ON-OFF-ON",
+            "Manufacturer": "null",
+            "Supplier": "LCSC",
+            "Supplier Part": "C9900183726"
+          }
+        ],
+        [
+          "DC-DC MP2307DN",
+          1,
+          "MP2307DN_DC_DC_DOWN",
+          "U1",
+          {
+            "Manufacturer Part": "",
+            "Manufacturer": "",
+            "Supplier": "",
+            "Supplier Part": ""
+          }
+        ]
+      ],
+      "updateTime": 1759927694,
+      "createTime": 1759926285,
+      "histories": [],
+      "created_at": "2025-10-08 19:24:45",
+      "updated_at": "2025-10-08 19:48:14"
+    }
+  ],
+  "sort": [],
+  "title": "HethongDien_dientuOto",
+  "foldername": "HethongDien_dientuOto",
+  "schfilename": "HethongDien_dientuOto.json",
+  "schfilemtime": 1759917198304
+}
